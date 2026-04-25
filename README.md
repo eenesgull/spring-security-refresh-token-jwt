@@ -26,7 +26,7 @@ Projenin temel amacı, kısa ömürlü **Access Token**'lar ile uzun ömürlü v
 | POST | `/refresh` | Elindeki Refresh Token ile yeni bir Access Token üretir. | Herkese Açık |
 | GET | `/message` | Sistemin çalıştığını doğrulamak için örnek korumalı uç nokta. | Token Gerekli |
 
-## ⚙️ Kurulum ve Çalıştırma
+##  Kurulum ve Çalıştırma
 
 1. Projeyi bilgisayarınıza indirin veya klonlayın.
 2. Yerel PostgreSQL sunucunuzda `jwt_db` isimli boş bir veritabanı oluşturun.
